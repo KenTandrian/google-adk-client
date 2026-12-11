@@ -62,8 +62,8 @@
   },
   "homepage": "https://github.com/KenTandrian/google-adk-client#readme",
   "devDependencies": {
-    "@assistant-ui/react": "0.15.38",
-    "@assistant-ui/react-google-adk": "0.0.43",
+    "@assistant-ui/react": "0.15.40",
+    "@assistant-ui/react-google-adk": "0.0.44",
     "@biomejs/biome": "2.6.10",
     "@google/adk": "2.5.0",
     "@types/node": "26.6.11",
