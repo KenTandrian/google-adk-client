@@ -13,13 +13,13 @@ importers:
         version: 0.16.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react-dom@19.2.7(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
       '@assistant-ui/react-google-adk':
         specifier: 0.0.48
-        version: 0.0.48(@assistant-ui/store@0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@google/adk@2.6.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react@19.3.1)
+        version: 0.0.48(@assistant-ui/store@0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@google/adk@2.7.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.9.1)(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react@19.3.1)
       '@biomejs/biome':
         specifier: 2.6.11
         version: 2.6.11
       '@google/adk':
-        specifier: 2.6.0
-        version: 2.6.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)
+        specifier: 2.7.0
+        version: 2.7.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.9.1)(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -420,8 +420,8 @@ packages:
     resolution: {integrity: sha512-XMJIk7GIeavFLP5A3YEUlowKa5Y5PZRrnnuTJcqR0k+lFKkv7+IWpdRp+Xbqb8xNDrvQaE2hP2RYPUylyD5EdA==}
     engines: {node: '>=18.0.0'}
 
-  '@google/adk@2.6.0':
-    resolution: {integrity: sha512-BzBtsvEmE072ixH1TVBVzqP6+ezznMICOv4cGOMppBanKUBc9CYIHieysIydHlS9sd23VR8UpU2aXr8jVs8Qfw==}
+  '@google/adk@2.7.0':
+    resolution: {integrity: sha512-leiVfyQPQA3eDSLvmYS78RkLqeOimzH2BdNbWIrrg0CY4dDA4DG+uwJ25XAmwVqj4Fa+V7FsaPJ0UMIWQtZOKA==}
     peerDependencies:
       '@google-cloud/aiplatform': ^6.10.0
       '@google-cloud/secret-manager': ^7.2.0
@@ -433,6 +433,8 @@ packages:
       '@mikro-orm/postgresql': ^7.2.5
       '@mikro-orm/sqlite': ^7.2.5
       '@modelcontextprotocol/sdk': ^1.26.0
+      '@opentelemetry/api': ^1.9.0
+      '@opentelemetry/api-logs': '>=0.200.0 <1.0.0'
       express: ^4.22.1 || ^5.1.0
     peerDependenciesMeta:
       '@google-cloud/aiplatform':
@@ -3399,7 +3401,7 @@ snapshots:
       - ioredis
       - redis
 
-  '@assistant-ui/react-google-adk@0.0.48(@assistant-ui/store@0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@google/adk@2.6.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react@19.3.1)':
+  '@assistant-ui/react-google-adk@0.0.48(@assistant-ui/store@0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@google/adk@2.7.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.9.1)(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react@19.3.1)':
     dependencies:
       '@assistant-ui/core': 0.3.47(@assistant-ui/store@0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.223.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@types/react@19.3.4)(ai@7.1.14(zod@4.6.7))(react@19.3.1)
       '@assistant-ui/store': 0.3.26(@assistant-ui/tap@0.9.29(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
@@ -3408,7 +3410,7 @@ snapshots:
       assistant-stream: 0.3.65(ai@7.1.14(zod@4.6.7))
       react: 19.3.1
     optionalDependencies:
-      '@google/adk': 2.6.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)
+      '@google/adk': 2.7.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.9.1)(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)
       '@types/react': 19.3.4
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -3660,7 +3662,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@google/adk@2.6.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)':
+  '@google/adk@2.7.0(@google-cloud/aiplatform@6.11.0)(@google-cloud/storage@7.21.0(encoding@0.1.13))(@grpc/grpc-js@1.14.4)(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.9.1)(dataloader@2.2.3)(encoding@0.1.13)(express@5.2.1)':
     dependencies:
       '@a2a-js/sdk': 0.3.14(@grpc/grpc-js@1.14.4)(express@5.2.1)
       '@google-cloud/vertexai': 1.12.0(@modelcontextprotocol/sdk@1.30.0(zod@4.6.7))(encoding@0.1.13)
